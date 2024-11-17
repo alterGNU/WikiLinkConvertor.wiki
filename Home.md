@@ -1,3 +1,3 @@
 Welcome to the WikiLinkConvertor wiki!
 
-- link to file [toto.titi.tutu.md](toto.titi.tutu.md)
+- link to file [toto.titi.tutu.md](https://github.com/alterGNU/WikiLinkConvertor/wiki/toto.titi.tutu)

@@ -1,3 +1,3 @@
 # This is toto.titi.tutu file
 
-[Home](Home.md)
+[Home](https://github.com/alterGNU/WikiLinkConvertor/wiki/home)
