@@ -2,15 +2,31 @@
 
 ## TOC
 - [Exemples](#exemples)
-    - [f1](#f1)
-    - [f2](#f2)
-    - [f3](#f3)
+    - [f0()](#f0)
+    - [f1(toto)](#f1toto)
+    - [f2(titi)](#f2titi)
+    - [f3(tutu)](#f3tutu)
 - [Sources](#sources)
 
 --- 
 ## Exemples
 
-### f1()
+### f0()
+- **Usage**: 
+- **Args** : 
+    - arg1 : 
+    - arg2 : 
+- **Exemples** : 
+    ```bash
+    ...
+    ...
+    ...
+    ```
+[🆙](#page-title)
+
+--- 
+
+### f1(toto)
 - **Usage**: 
 - **Args** : 
     - arg1 : 
